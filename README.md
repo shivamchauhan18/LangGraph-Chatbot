@@ -110,4 +110,5 @@ PRs and suggestions are welcome! Please open an issue for discussions.
 ---
 
 ## 📜 License
-MIT License © 2025 Your Name  
+MIT License © 2025 Shivam
+
